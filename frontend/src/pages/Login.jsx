@@ -131,7 +131,7 @@ const Login = ({ onLogin }) => {
                             type="password"
                             className="input-glass"
                             placeholder="Password (admin123)"
-                            value={password}
+                            value={password1}
                             onChange={(e) => setPassword(e.target.value)}
                             style={{ paddingLeft: '48px' }}
                             required
