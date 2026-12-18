@@ -5,6 +5,8 @@ An intelligent traffic management system that optimizes traffic signal timing ba
 login credentials
 Username: admin
 Password: admin123
+
+--
 🔗 Live Demo  **[Smart Traffic Density & Signal Optimization System – Live Application](https://smart-traffic-density-signal-optimi-ten.vercel.app/)**
 
 ---
