@@ -2,6 +2,9 @@
 
 An intelligent traffic management system that optimizes traffic signal timing based on real-time traffic density analysis to reduce congestion, minimize wait times, and improve traffic flow efficiency.
 
+🔗 Live Demo  **[Smart Traffic Density & Signal Optimization System – Live Application](https://smart-traffic-density-signal-optimi-ten.vercel.app/)**
+
+---
 ##  Project Overview
 
 The Smart Traffic Density Signal Optimization System is designed to address urban traffic congestion through intelligent signal control. The system uses density-based algorithms to dynamically adjust traffic light timings at intersections, reducing bottlenecks and improving overall traffic flow.
