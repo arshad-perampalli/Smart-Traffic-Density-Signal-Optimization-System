@@ -4,8 +4,8 @@ import { Lock, User } from 'lucide-react';
 import API_URL from '../api';
 
 const Login = ({ onLogin }) => {
-    const [username, setUsername] = useState('');
-    const [password, setPassword] = useState('');
+    const [username (admin), setUsername] = useState('');
+    const [password (admin123), setPassword] = useState('');
     const [error, setError] = useState('');
     const [loading, setLoading] = useState(false);
 
