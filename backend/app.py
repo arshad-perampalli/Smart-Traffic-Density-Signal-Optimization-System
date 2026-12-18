@@ -14,12 +14,20 @@ from model_metrics import ModelMetrics
 app = FastAPI(title="Smart Traffic System API")
 
 # Enable CORS
+FRONTEND_URL = os.getenv(
+    "FRONTEND_URL",
+    "http://localhost:5173"
+)
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=[
+        "http://localhost:5173",
+        FRONTEND_URL
+    ],
     allow_credentials=True,
     allow_methods=["*"],
-    allow_headers=["*"],
+    allow_headers=["*"]
 )
 
 UPLOAD_DIR = os.path.join(os.path.dirname(__file__), "uploads")
