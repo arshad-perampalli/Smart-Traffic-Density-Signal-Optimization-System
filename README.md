@@ -158,6 +158,12 @@ To contribute to this project:
 - Check firewall settings
 - Ensure correct API endpoint configuration in frontend
 
+## Dashboard 
+
+ ![Input Form](https://github.com/arshad-perampalli/Smart-Traffic-Density-Signal-Optimization-System/blob/605b578bb2efc685ca3654006d4bbfe5584c22f2/dashboard.png?raw=true)  
+
+ ---
+
 ## License
 
 This project is provided as-is for educational and research purposes.
