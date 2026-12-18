@@ -16,8 +16,8 @@ const Login = ({ onLogin }) => {
 
         try {
             const formData = new URLSearchParams();
-            formData.append('username (admin)', username);
-            formData.append('password (admin123)', password);
+            formData.append('username', username);
+            formData.append('password', password);
 
             const res = await fetch(`${API_URL}/login`, {
                 method: 'POST',
