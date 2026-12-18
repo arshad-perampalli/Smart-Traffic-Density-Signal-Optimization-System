@@ -3,7 +3,9 @@
 An intelligent traffic management system that optimizes traffic signal timing based on real-time traffic density analysis to reduce congestion, minimize wait times, and improve traffic flow efficiency.
 
 login credentials
+
 Username: admin
+
 Password: admin123
 
 
