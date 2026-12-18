@@ -1,5 +1,6 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Activity, Camera, AlertTriangle, Battery, Navigation, BarChart3, Clock, Map as MapIcon } from 'lucide-react';
+import API_URL from '../api';
 
 const Dashboard = () => {
     const [stats, setStats] = useState({
@@ -74,7 +75,7 @@ const Dashboard = () => {
 
     useEffect(() => {
         const fetchStats = () => {
-            fetch('http://localhost:8000/stats')
+            fetch(`${API_URL}/stats`)
                 .then(res => res.json())
                 .then(data => {
                     if (data.status === 'success') setStats(data.data);
@@ -111,7 +112,7 @@ const Dashboard = () => {
 
     useEffect(() => {
         const fetchRL = () => {
-            fetch('http://localhost:8000/rl_stats')
+            fetch(`${API_URL}/rl_stats`)
                 .then(res => res.json())
                 .then(data => { if (data.status === 'success') setRlStats(data.data); })
                 .catch(() => {});
@@ -218,7 +219,7 @@ const Dashboard = () => {
                                 )}
 
                                 <img
-                                    src={`http://localhost:8000/video_feed/${lane}`}
+                                    src={`${API_URL}/video_feed/${lane}`}
                                     alt={`Lane ${lane} Neural Feed`}
                                     style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                                     onError={(e) => {
@@ -310,7 +311,7 @@ const Dashboard = () => {
                         <p style={{ color: 'var(--text-secondary)', fontSize: '0.85rem', marginBottom: '12px', textTransform: 'uppercase', letterSpacing: '1px' }}>Confusion Matrix</p>
                         <div>
                             <img
-                                src="http://localhost:8000/confusion_matrix_image"
+                                src={`${API_URL}/confusion_matrix_image`}
                                 alt="Confusion Matrix"
                                 style={{ width: '100%', borderRadius: '8px', border: '1px solid var(--border-color)' }}
                             />
