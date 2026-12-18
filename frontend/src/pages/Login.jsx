@@ -4,8 +4,8 @@ import { Lock, User } from 'lucide-react';
 import API_URL from '../api';
 
 const Login = ({ onLogin }) => {
-    const [username (admin), setUsername] = useState('');
-    const [password (admin123), setPassword] = useState('');
+    const [username , setUsername] = useState('');
+    const [password , setPassword] = useState('');
     const [error, setError] = useState('');
     const [loading, setLoading] = useState(false);
 
@@ -16,8 +16,8 @@ const Login = ({ onLogin }) => {
 
         try {
             const formData = new URLSearchParams();
-            formData.append('username', username);
-            formData.append('password', password);
+            formData.append('username (admin)', username);
+            formData.append('password (admin123)', password);
 
             const res = await fetch(`${API_URL}/login`, {
                 method: 'POST',
